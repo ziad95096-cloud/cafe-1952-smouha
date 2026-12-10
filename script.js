@@ -1,6 +1,6 @@
 /* الإعدادات */
 var SETTINGS = {
-  whatsapp: "201000000000",
+  whatsapp: "201274550004",
   defaultMessage: "السلام عليكم، عايز أحجز ترابيزة في كافيه ١٩٥٢",
   creditUrl: "https://ziad-elsayad.pages.dev/"
 };
